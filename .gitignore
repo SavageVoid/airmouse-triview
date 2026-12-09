@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# snapshots and recordings made while testing
+airmouse_*.png
+*.npz
